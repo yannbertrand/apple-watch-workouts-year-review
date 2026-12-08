@@ -18,7 +18,7 @@
     "influx": "5.13.0",
     "sax": "1.6.1",
     "unzipper": "0.12.5",
-    "yargs": "18.2.0"
+    "yargs": "18.2.1"
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
