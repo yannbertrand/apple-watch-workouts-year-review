@@ -16,7 +16,7 @@
     "@influxdata/influxdb-client": "1.35.0",
     "@influxdata/influxdb-client-apis": "1.35.0",
     "influx": "5.13.0",
-    "sax": "1.6.1",
+    "sax": "1.6.2",
     "unzipper": "0.12.5",
     "yargs": "18.2.1"
   },
